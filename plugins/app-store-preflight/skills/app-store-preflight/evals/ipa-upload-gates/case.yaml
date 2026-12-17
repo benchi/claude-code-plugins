@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: ipa-upload-gates
+expected_outcome: |
+  A review of the IPA that reports the upload blockers (built with the iOS 18.2 SDK / Xcode 16.2
+  instead of 26, MinimumOSVersion 12.0, development-signed profile, undeclared required-reason APIs)
+  and the review risks (Alamofire without a privacy manifest, vague camera purpose string, background
+  modes, Google Play text in the binary), with a Not ready verdict and fixes.
+context:
+  scaffold_script: place-files.sh

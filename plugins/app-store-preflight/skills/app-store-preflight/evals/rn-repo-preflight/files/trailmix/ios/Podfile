@@ -1,0 +1,4 @@
+platform :ios, '12.4'
+target 'TrailMix' do
+  use_react_native!
+end

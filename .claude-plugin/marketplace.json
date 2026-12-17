@@ -1,0 +1,14 @@
+{
+  "name": "benchi-code-plugins",
+  "description": "Claude Code plugins by Laurent Benchimol",
+  "owner": {
+    "name": "Laurent Benchimol"
+  },
+  "plugins": [
+    {
+      "name": "app-store-preflight",
+      "source": "./plugins/app-store-preflight",
+      "description": "Review a mobile app before App Store or Google Play submission: refreshes current Apple and Google rules, checks the project and built .ipa/.aab, and reports likely rejection causes with fixes."
+    }
+  ]
+}

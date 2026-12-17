@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: rn-repo-preflight
+expected_outcome: |
+  A preflight report on the React Native repo with a verdict of Not ready, built on rules refreshed
+  from Apple's and Google's live pages, with confirmed blockers (iOS deployment target 12.4, targetSdk
+  34, missing camera purpose string, missing privacy manifest, app name over 30 characters) and high-
+  risk items (no restore purchases, Google sign-in without Sign in with Apple, no account deletion,
+  restricted Android permissions, placeholder text, no UGC report/block, ads without ATT,
+  Android/Google Play mentions on iOS), each with evidence and a fix, plus a Not verified section.
+context:
+  scaffold_script: place-files.sh

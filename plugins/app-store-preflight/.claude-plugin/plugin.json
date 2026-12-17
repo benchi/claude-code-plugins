@@ -1,0 +1,21 @@
+{
+  "name": "app-store-preflight",
+  "version": "0.1.0",
+  "description": "Pre-submission review of iOS and Android apps for the Apple App Store and Google Play. Refreshes the current App Review Guidelines and Play policies, runs bundled checks on the project source and the built .ipa/.aab/.apk, and writes a prioritized report of likely rejection causes with evidence and fixes.",
+  "author": {
+    "name": "Laurent Benchimol"
+  },
+  "keywords": [
+    "app-store",
+    "google-play",
+    "ios",
+    "android",
+    "app-review",
+    "react-native",
+    "flutter",
+    "release"
+  ],
+  "homepage": "https://github.com/benchi/claude-code-plugins/tree/main/plugins/app-store-preflight",
+  "repository": "https://github.com/benchi/claude-code-plugins",
+  "license": "MIT"
+}

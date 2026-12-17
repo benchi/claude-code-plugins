@@ -1,0 +1,12 @@
+apply plugin: "com.android.application"
+android {
+    compileSdk rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "com.trailmix.app"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 42
+        versionName "2.3.0"
+    }
+}
+dependencies { implementation("com.facebook.react:react-android") }
